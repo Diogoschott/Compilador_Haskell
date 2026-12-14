@@ -1,0 +1,47 @@
+int fat(int n) {
+  if (n <= 1) { return 1; }
+  return n * fat(n - 1);
+}
+double media(int a, double b) {
+  double r;
+  r = (a + b) / 2;
+  return r;
+}
+void mostra(string s) {
+  print(s);
+}
+int dobro(int x) { return x * 2; }
+{
+  int i, n, soma;
+  double d;
+  string s, t;
+  print("fatorial de 5:");
+  print(fat(5));
+  d = media(3, 4.5);
+  print(d);
+  i = 0;
+  soma = 0;
+  while (i < 10 && !(i == 7)) {
+    soma = soma + i;
+    i = i + 1;
+  }
+  print(soma);
+  if (i == 7 || i > 100) { print("parou no 7"); } else { print("erro"); }
+  s = "abc";
+  t = "abd";
+  if (s < t) { mostra("abc < abd"); }
+  if (s /= t) { mostra("diferentes"); }
+  n = -3 + 200 + 40000;
+  print(n);
+  dobro(5);
+  d = 0.01 * 100;
+  print(d);
+  i = d;
+  print(i);
+  read(n);
+  read(d);
+  read(s);
+  print(n + 1);
+  print(d * 2);
+  print(s);
+}

@@ -1,0 +1,28 @@
+double media(int a, double b) {
+  double r;
+  r = (a + b) / 2;
+  return r;
+}
+int trunc(double x) {
+  return x;
+}
+void mostra(string s) {
+  print(s);
+  return;
+}
+{
+  int i, n;
+  double d;
+  string s, t;
+  i = 3;
+  d = i;
+  d = media(i, 2);
+  i = media(1, 2.5);
+  n = trunc(7);
+  s = "oi";
+  t = "ola";
+  if (s == t) { print(i); } else { print(d); }
+  while (i < d && !(n >= 2.5)) { i = i + 1; }
+  mostra("fim");
+  mostra(s);
+}

@@ -1,0 +1,27 @@
+int f(int a, int a) {
+  int b;
+  string b;
+  return 1.5;
+}
+int f(int z) { return z; }
+void p() { return 3; }
+int q() { return; }
+{
+  int i;
+  double d;
+  string s;
+  x = 1;
+  i = y + 1;
+  i = s + 1;
+  s = 1;
+  i = "texto";
+  if (s == i) { print(i); }
+  if (s < d) { print(i); }
+  g(1);
+  i = f(1, 2);
+  i = f(s);
+  d = f(2.5);
+  i = p();
+  print(p());
+  read(w);
+}

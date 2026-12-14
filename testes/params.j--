@@ -1,0 +1,10 @@
+int g(int a, double b, string c) { return a; }
+{
+  int i;
+  double d;
+  string s;
+  i = g(s, 1, "x");
+  i = g(2.5, d, 3);
+  g(1, 2, s);
+  d = g(1, 1, s) + 1.5;
+}
